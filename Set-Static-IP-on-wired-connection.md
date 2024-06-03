@@ -1,0 +1,2 @@
+As "DHCPD" as been deprecated since Raspbian Bookworm, you have to use "nmcli" method.
+You will find a tutorial on [this](https://www.abelectronics.co.uk/kb/article/31/set-a-static-ip-address-on-raspberry-pi-os-bookworm) page.
